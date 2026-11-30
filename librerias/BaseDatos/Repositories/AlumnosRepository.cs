@@ -38,4 +38,6 @@ public class AlumnosRepository : Repository
             x => x.NumControl == numControl,
             Builders<Alumno>.Update.Set(x => x.Foto, null));
     }
+
+    
 }

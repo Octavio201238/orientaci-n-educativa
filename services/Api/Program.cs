@@ -30,6 +30,8 @@ builder.Services.AddSingleton<IMongoClient>(sp =>
 // Configurar repositorios
 builder.Services.AddTransient<AlumnosRepository>(); 
 builder.Services.AddTransient<DocentesRepository>();
+builder.Services.AddTransient<VideojuegosRepository>();
+builder.Services.AddTransient<PasesSalidaRepository>();
 // Fin repositorios 
 var app = builder.Build();
 

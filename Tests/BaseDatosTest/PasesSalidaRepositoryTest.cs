@@ -128,7 +128,7 @@ public class PaseSalidaRepositoryTest
     public async Task Modificar()
     {
         var repository = this.serviceProvider.GetRequiredService<PasesSalidaRepository>();
-        PaseSalida pase = new()
+        PaseSalidaModificar pase = new()
         {
             Id = ObjectId.Parse("6afc65759d361b4506dd72dc"),
             Fecha = new DateTime(2026, 10, 30, 9, 15, 0),

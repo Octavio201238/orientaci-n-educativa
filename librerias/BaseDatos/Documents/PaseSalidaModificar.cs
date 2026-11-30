@@ -1,12 +1,6 @@
 using MongoDB.Bson;
 
-
-
-
 namespace BaseDatos.Documents;
-
-
-
 
 public class PaseSalidaModificar
 {
