@@ -11,7 +11,8 @@ if (ViewData[index:"NumControl"] != null )
 }
 
 @section Scripts{
-    <script src="~/js/datos-alumnos.js" ></script>
+     <script src="~/js/listado-pases-salida.js" asp-append-version="true"></script>
+    <script src="~/js/datos-alumnos.js" asp-append-version="true"></script>
 }
 
 <h1>Informacion del Alumno @numControl</h1>
@@ -115,33 +116,7 @@ if (ViewData[index:"NumControl"] != null )
      </div>
 
      <div class="col-sm-8">
-
-       <div class="card">
-        <div class="card-header d-flex justify-content-between align-items-center">
-            <div class="h5">Pases de Salida</div>
-            <div>
-                <button class="btn btn-primary">Nuevo</button>
-            </div>
-        </div>
-        <div class="card-body">
-            <table class="table table-striped">
-                <thead>
-                    <tr>
-                        <th>Fecha</th>
-                        <th>Hora</th>
-                        <th>Motivo</th>
-                        <th></th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td colspan="4">No hay registros para mostrar</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-       </div>
-     
+<partial name="ListadoPases" />
      </div>
   </div>
 </div>
