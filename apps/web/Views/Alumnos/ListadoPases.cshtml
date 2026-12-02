@@ -12,15 +12,15 @@
                         <th>Fecha</th>
                         <th>Tutor</th>
                         <th>Parentesco</th>
-                        <th>Teléfono</th>
+                        <th>Telefono</th>
                         <th>Motivo</th>
                         <th>Comentarios</th>
                         <th></th>
                     </tr>
                 </thead>
-                <tbody>
+                <tbody data-bind="if: registros().length === 0">                     
                     <tr>
-                        <td colspan="7">No hay registros para mostrar</td>
+                        <td colspan="4">No hay registros para mostrar</td>
                     </tr>
                 </tbody>
                 <tbody data-bind="foreach: registros">
