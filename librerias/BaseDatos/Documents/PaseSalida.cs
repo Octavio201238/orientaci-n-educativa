@@ -16,4 +16,8 @@ public string Telefono { get; set;} = string.Empty;
      public string Motivo { get; set;} = string.Empty; 
      public string? Comentarios { get; set;} 
   
+  public string IdRegistro
+{
+    get { return Id.ToString(); }
+}
 }

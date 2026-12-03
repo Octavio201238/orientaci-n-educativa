@@ -23,4 +23,16 @@ if (resp.ok) {
     self.registros(datosprocesados);
 }
  }
+
+ this.eliminar = async (registro) => {
+ if (confirm("¿Desea eliminar el pase de salida con fecha " + registro.Fecha + "?")) {
+const resp = await fetch("http://localhost:5000/pases-salida/" + registro.IdRegistro, {
+    "method": "DELETE" 
+});
+
+if (resp.ok) {
+    self.cargarPases();
+}
+ }
+ };
 }

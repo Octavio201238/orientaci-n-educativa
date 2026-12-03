@@ -48,12 +48,11 @@ public async Task<IActionResult> ConsultarPase(string id)
 [HttpDelete("{id}")]
 public async Task<IActionResult> EliminarPase(string id)
 {
-  ObjectId objectId = ObjectId.Parse(id);
-await this.pasesSalidaRepository.Consultar(objectId);
+    ObjectId objectId = ObjectId.Parse(id);
+    await this.pasesSalidaRepository.Eliminar(objectId);
 
-return NoContent();
+    return NoContent();
 }
-
 [HttpPost]
 public  async Task<IActionResult> CrearPase(PaseSalida pase)
 {
